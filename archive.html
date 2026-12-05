@@ -1,47 +1,16 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Serif+Tamil:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<title>Archive — RG Writes</title>
-</head>
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Serif+Tamil:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><title>Archive — RG Writes</title></head>
 <body>
-<header class="siteHead">
-  <div class="shell headInner">
-    <a class="logo" href="index.html">RG Writes<span>.</span></a>
-    <nav class="mainNav">
-      <a href="?label=Cinema">Cinema</a>
-      <a href="?label=Books">Books</a>
-      <a href="?label=Fiction">Fiction</a>
-      <a href="?label=Culture">Culture</a>
-      <a href="?label=Essays">Essays</a>
-      <a href="archive.html">Archive</a>
-      <a href="archive.html">Search</a>
-      <a href="index.html#about">About</a>
-    </nav>
-  </div>
-</header>
-<main class="shell archivePage">
-  <div class="archiveKicker">THE ARCHIVE</div>
-  <h1 class="archiveTitle" id="archiveTitle">Archive</h1>
-  <div class="archiveControls">
-    <div class="filters">
-      <a href="archive.html">All</a>
-      <a href="?label=Cinema">Cinema</a>
-      <a href="?label=Books">Books</a>
-      <a href="?label=Fiction">Fiction</a>
-      <a href="?label=Culture">Culture</a>
-      <a href="?label=Essays">Essays</a>
-    </div>
-  </div>
-  <div id="archiveList" class="archiveList"></div>
+<header class="header"><div class="shell header-inner"><a class="logo" href="index.html">RG Writes<span>.</span></a><nav class="nav"><a href="?label=Cinema">Cinema</a><a href="?label=Books">Books</a><a href="?label=Fiction">Fiction</a><a href="?label=Culture">Culture</a><a href="?label=Essays">Essays</a><a href="archive.html">Archive</a><a href="#search">Search</a><a href="index.html#about">About</a><a class="edit" href="https://github.com/rajagopalmookaiyah-ctrl/rg-writer-site/blob/main/data.js">Edit</a></nav><button class="menuBtn">Menu</button></div></header>
+<main class="shell archive-page">
+<div class="archive-kicker">THE ARCHIVE</div><h1 id="archiveTitle">Archive</h1>
+<div class="archive-controls"><div class="filters"><a href="archive.html">All</a><a href="?label=Cinema">Cinema</a><a href="?label=Books">Books</a><a href="?label=Fiction">Fiction</a><a href="?label=Culture">Culture</a><a href="?label=Essays">Essays</a></div>
+<div class="year-filter"><label>Year</label><select id="yearSelect"><option value="">All years</option></select><button id="viewBtn">View</button></div></div>
+<input id="archiveSearch" type="search" placeholder="Search writing…" aria-label="Search writing">
+<div id="articleCount" class="count"></div><div id="archiveList"></div>
 </main>
-<script src="data.js"></script>
-<script src="app.js"></script>
-</body>
-</html>
+<section class="profile-band"><div class="shell profile-grid"><div class="profile"><img src="https://avatars.githubusercontent.com/u/353122366?v=4" alt="Rajagopal Mookaiyah"><div><h3>Rajagopal Mookaiyah</h3><b>WRITER / JOURNALIST</b><p>Tamil writer and journalist writing about cinema, culture and the people behind the stories.</p></div></div><div class="connect"><h3>Watch & Connect</h3><div><a href="mailto:">Mail ↗</a><a href="#">Instagram ↗</a><a href="#">Facebook ↗</a><a href="#">YouTube ↗</a><a href="#">X ↗</a></div></div></div><div class="shell copyright"><span>© 2026 RG Writes</span><span>Independent writing by RG</span></div></section>
+<script src="data.js"></script><script src="app.js"></script></body></html>
