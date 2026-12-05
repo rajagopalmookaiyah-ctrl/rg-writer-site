@@ -1,6 +1,7 @@
-# RG — Writer / Journalist
+# RG Writes / Goodbye Handwrites
 
-A lightweight editorial writer website.
+Independent writer website for RG.
 
-## GitHub Pages
-Settings → Pages → Deploy from branch → main → /(root) → Save.
+Navigation: Cinema · Books · Fiction · Culture · Essays · Archive
+
+Add new posts by editing `data.js`. GitHub Pages publishes from `main` / root.
