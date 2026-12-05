@@ -11,73 +11,77 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Serif+Tamil:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <title>RG Writes — Independent Writing</title>
-<meta name="description" content="Independent writing by RG on cinema, books, fiction, culture and essays.">
 </head>
 <body id="top">
-<header class="topbar shell">
-  <a class="wordmark" href="index.html" aria-label="RG Writes home">RG Writes</a>
-  <button class="menuBtn" aria-label="Open menu">Menu</button>
-  <nav class="nav" aria-label="Primary navigation">
-    <a href="archive.html?label=Cinema">Cinema</a>
-    <a href="archive.html?label=Books">Books</a>
-    <a href="archive.html?label=Fiction">Fiction</a>
-    <a href="archive.html?label=Culture">Culture</a>
-    <a href="archive.html?label=Essays">Essays</a>
-    <a href="archive.html">Archive</a>
-  </nav>
-  <div class="tools">
-    <a href="archive.html" class="toolLink">Search</a>
-    <a href="#about" class="toolLink">About</a>
+<header class="topbar">
+  <div class="shell header-inner">
+    <a class="wordmark" href="index.html">RG Writes<span>.</span></a>
+    <button class="menuBtn" aria-label="Open menu">Menu</button>
+    <nav class="nav">
+      <a href="archive.html?label=Cinema">Cinema</a>
+      <a href="archive.html?label=Books">Books</a>
+      <a href="archive.html?label=Fiction">Fiction</a>
+      <a href="archive.html?label=Culture">Culture</a>
+      <a href="archive.html?label=Essays">Essays</a>
+      <a href="archive.html">Archive</a>
+      <a href="archive.html">Search</a>
+      <a href="#about">About</a>
+    </nav>
   </div>
 </header>
 
-<main>
-  <section class="lead shell">
-    <div class="lead-copy">
-      <p class="kicker">INDEPENDENT WRITING · CINEMA, BOOKS, FICTION, CULTURE & ESSAYS</p>
-      <p class="latest-label">LATEST · ESSAY</p>
-      <h1 id="featuredTitle">ஹரகிரி : கௌரவத்தை எதிர்த்து ஒரு கேள்வி</h1>
-      <p id="featuredExcerpt" class="lead-excerpt"></p>
-      <div class="lead-meta">
-        <span id="featuredMeta"></span>
-        <a id="featuredLink" class="readLink" href="#">Read article →</a>
-      </div>
-    </div>
+<main class="shell">
+  <section class="intro-line">
+    <span>INDEPENDENT WRITING · CINEMA, BOOKS, FICTION, CULTURE & ESSAYS</span>
+    <span>BY RAJAGOPAL MOOKAIYAH</span>
   </section>
 
-  <section class="recent shell">
+  <section class="feature">
+    <div class="feature-copy">
+      <p class="feature-kicker">LATEST · ESSAY</p>
+      <h1 id="featuredTitle">ஹரகிரி : எது கௌரவம்?</h1>
+      <p id="featuredExcerpt" class="feature-excerpt"></p>
+      <p id="featuredDate" class="feature-date"></p>
+      <a id="featuredLink" class="read-article" href="#">Read article →</a>
+    </div>
+    <a id="featuredImage" class="feature-image" href="#" aria-label="Read latest article"></a>
+  </section>
+
+  <section class="recent">
     <div class="section-head">
       <h2>Recent writing</h2>
       <a href="archive.html">All articles →</a>
     </div>
-    <div id="recentList" class="recentList"></div>
-  </section>
-
-  <section id="about" class="about shell">
-    <div class="about-name">
-      <h2>Rajagopal Mookaiyah</h2>
-      <p>WRITER / JOURNALIST</p>
-    </div>
-    <div class="about-copy">
-      <p>Tamil writer and journalist writing about cinema, books, fiction, culture and the people behind the stories.</p>
-    </div>
-    <div class="connect">
-      <p>Watch & Connect</p>
-      <div class="connect-links">
-        <a href="mailto:">Mail ↗</a>
-        <a href="#" aria-label="Instagram">Instagram ↗</a>
-        <a href="#" aria-label="Facebook">Facebook ↗</a>
-        <a href="#" aria-label="YouTube">YouTube ↗</a>
-        <a href="#" aria-label="X">X ↗</a>
-      </div>
-    </div>
+    <div id="recentList"></div>
   </section>
 </main>
 
-<footer class="footer shell">
-  <span>© 2026 RG Writes</span>
-  <span>Independent writing by RG</span>
-</footer>
+<section id="about" class="about-band">
+  <div class="shell about-grid">
+    <div class="about-person">
+      <div class="portrait"></div>
+      <div>
+        <h2>Rajagopal Mookaiyah</h2>
+        <p class="role">WRITER / JOURNALIST</p>
+        <p class="bio">Tamil writer and journalist writing about cinema, culture and the people behind the stories.</p>
+      </div>
+    </div>
+    <div class="connect">
+      <h2>Watch &amp; Connect</h2>
+      <div class="connect-links">
+        <a href="mailto:">Mail ↗</a>
+        <a href="#">Instagram ↗</a>
+        <a href="#">Facebook ↗</a>
+        <a href="#">YouTube ↗</a>
+        <a href="#">X ↗</a>
+      </div>
+    </div>
+  </div>
+  <div class="shell footer-line">
+    <span>© 2026 RG Writes</span>
+    <span>Independent writing by RG</span>
+  </div>
+</section>
 
 <script src="data.js"></script>
 <script src="app.js"></script>
